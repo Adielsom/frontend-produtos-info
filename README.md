@@ -3,7 +3,7 @@
 Interface Web desenvolvida em **React** com **Vite** para o catálogo de produtos de informática do Projeto Integrador Full Stack, referente à disciplina de **Programação para Internet II** (Curso de Tecnologia em Análise e Desenvolvimento de Sistemas — IFPI Campus Corrente), sob orientação do Prof. Dr. Misael Costa Júnior.
 
 ## Integrantes
-* Adielson de Oliveira Santos
+* Adielson de Oliveira Santos, Rafael Henrique e Caio Vieira
 
 ## Descrição do Projeto
 Aplicação front-end componentizada que exibe o catálogo de produtos de uma loja de informática (`Hardware`, `Periféricos`, `Armazenamento` e `Monitores`), utilizando componentes reutilizáveis (`Cabecalho`, `ProdutoCard` e `Rodape`), passagem de dados via `props` e estilização customizada em CSS.

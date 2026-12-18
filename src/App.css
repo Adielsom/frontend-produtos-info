@@ -1,0 +1,124 @@
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.cabecalho {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 28px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.cabecalho h1 {
+  margin: 0 0 6px 0;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.cabecalho p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+main {
+  margin: 28px 0;
+}
+
+.secao-titulo {
+  margin-bottom: 20px;
+}
+
+.secao-titulo h2 {
+  margin: 0 0 4px 0;
+  color: #0f172a;
+  font-size: 1.45rem;
+}
+
+.secao-titulo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.produtos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.produto-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #0284c7;
+  border-radius: 10px;
+  padding: 18px;
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(2, 132, 199, 0.15);
+}
+
+.badge-categoria {
+  align-self: flex-start;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.produto-card h3 {
+  margin: 0 0 8px 0;
+  color: #0f172a;
+  font-size: 1.15rem;
+}
+
+.produto-marca {
+  margin: 0 0 12px 0;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.produto-preco {
+  margin: 0 0 14px 0;
+  color: #0284c7;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.produto-detalhes {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.88rem;
+  color: #475569;
+}
+
+.rodape {
+  text-align: center;
+  padding: 18px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.rodape p {
+  margin: 4px 0;
+}
